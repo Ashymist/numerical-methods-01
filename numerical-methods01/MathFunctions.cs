@@ -54,19 +54,23 @@ namespace numerical_methods01
 
         public static int FindGCD(int a, int b)
         {
-            if (a == 0)
-                return b;
-            if (b == 0)
-                return a;
+
+            int firstNum = a < 0 ? Math.Abs(a) : a;
+            int secondNum = b < 0 ? Math.Abs(b) : b;
+
+            if (firstNum == 0)
+                return secondNum;
+            if (secondNum == 0)
+                return firstNum;
 
             // Base case
-            if (a == b)
-                return a;
+            if (firstNum == secondNum)
+                return firstNum;
 
             // a is greater
-            if (a > b)
-                return FindGCD(a - b, b);
-            return FindGCD(a, b - a);
+            if (firstNum > secondNum)
+                return FindGCD(firstNum - secondNum, secondNum);
+            return FindGCD(firstNum, secondNum - firstNum);
         }
     }
 }
