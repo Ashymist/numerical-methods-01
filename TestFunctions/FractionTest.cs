@@ -26,6 +26,10 @@ namespace TestFunctions
             Fraction fraction4 = new Fraction(-2, 6);
             Assert.Equal(-1, fraction4.Numerator);
             Assert.Equal(3, fraction4.Denominator);
+
+            Fraction fraction5 = new Fraction(0.5);
+            Assert.Equal(1, fraction5.Numerator);
+            Assert.Equal(2, fraction5.Denominator);
         }
     }
 }
