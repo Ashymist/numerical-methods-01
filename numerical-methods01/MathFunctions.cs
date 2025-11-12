@@ -51,5 +51,22 @@ namespace numerical_methods01
 
             return result;
         }
+
+        public static int FindGCD(int a, int b)
+        {
+            if (a == 0)
+                return b;
+            if (b == 0)
+                return a;
+
+            // Base case
+            if (a == b)
+                return a;
+
+            // a is greater
+            if (a > b)
+                return FindGCD(a - b, b);
+            return FindGCD(a, b - a);
+        }
     }
 }
