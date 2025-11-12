@@ -1,0 +1,31 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 17
+VisualStudioVersion = 17.13.35919.96
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "numerical-methods01", "numerical-methods01\numerical-methods01.csproj", "{08D092B1-D9DE-48CC-BB7F-7E09CFF4FE2C}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "TestFunctions", "TestFunctions\TestFunctions.csproj", "{017C9167-5A20-4BF0-9B26-D88B4C3F6BFE}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{08D092B1-D9DE-48CC-BB7F-7E09CFF4FE2C}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{08D092B1-D9DE-48CC-BB7F-7E09CFF4FE2C}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{08D092B1-D9DE-48CC-BB7F-7E09CFF4FE2C}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{08D092B1-D9DE-48CC-BB7F-7E09CFF4FE2C}.Release|Any CPU.Build.0 = Release|Any CPU
+		{017C9167-5A20-4BF0-9B26-D88B4C3F6BFE}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{017C9167-5A20-4BF0-9B26-D88B4C3F6BFE}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{017C9167-5A20-4BF0-9B26-D88B4C3F6BFE}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{017C9167-5A20-4BF0-9B26-D88B4C3F6BFE}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+	GlobalSection(ExtensibilityGlobals) = postSolution
+		SolutionGuid = {D2A02AF8-4975-49E5-B215-A94121817562}
+	EndGlobalSection
+EndGlobal

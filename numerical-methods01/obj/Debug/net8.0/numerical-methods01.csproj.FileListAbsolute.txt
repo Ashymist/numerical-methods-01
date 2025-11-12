@@ -1,0 +1,14 @@
+C:\Users\inc\source\repos\numerical-methods01\numerical-methods01\bin\Debug\net8.0\numerical-methods01.exe
+C:\Users\inc\source\repos\numerical-methods01\numerical-methods01\bin\Debug\net8.0\numerical-methods01.deps.json
+C:\Users\inc\source\repos\numerical-methods01\numerical-methods01\bin\Debug\net8.0\numerical-methods01.runtimeconfig.json
+C:\Users\inc\source\repos\numerical-methods01\numerical-methods01\bin\Debug\net8.0\numerical-methods01.dll
+C:\Users\inc\source\repos\numerical-methods01\numerical-methods01\bin\Debug\net8.0\numerical-methods01.pdb
+C:\Users\inc\source\repos\numerical-methods01\numerical-methods01\obj\Debug\net8.0\numerical-methods01.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\inc\source\repos\numerical-methods01\numerical-methods01\obj\Debug\net8.0\numerical-methods01.AssemblyInfoInputs.cache
+C:\Users\inc\source\repos\numerical-methods01\numerical-methods01\obj\Debug\net8.0\numerical-methods01.AssemblyInfo.cs
+C:\Users\inc\source\repos\numerical-methods01\numerical-methods01\obj\Debug\net8.0\numerical-methods01.csproj.CoreCompileInputs.cache
+C:\Users\inc\source\repos\numerical-methods01\numerical-methods01\obj\Debug\net8.0\numerical-methods01.dll
+C:\Users\inc\source\repos\numerical-methods01\numerical-methods01\obj\Debug\net8.0\refint\numerical-methods01.dll
+C:\Users\inc\source\repos\numerical-methods01\numerical-methods01\obj\Debug\net8.0\numerical-methods01.pdb
+C:\Users\inc\source\repos\numerical-methods01\numerical-methods01\obj\Debug\net8.0\numerical-methods01.genruntimeconfig.cache
+C:\Users\inc\source\repos\numerical-methods01\numerical-methods01\obj\Debug\net8.0\ref\numerical-methods01.dll
