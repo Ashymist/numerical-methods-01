@@ -13,8 +13,9 @@ namespace numerical_methods01
         public double DoubleValue => (double)Numerator / Denominator;
 
         public Fraction(int numerator, int denominator) {
-            Numerator = numerator;
-            Denominator = denominator;
+            int gcd = MathFunctions.FindGCD(numerator, denominator);
+            Numerator = numerator / gcd;
+            Denominator = denominator / gcd;
         }
     }
 }
